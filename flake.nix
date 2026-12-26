@@ -61,8 +61,7 @@
             # Never fetch a toolchain. A go.mod ahead of the pinned Go must be a
             # clear error, not a silent download from go.dev outside the store.
             #
-            # CGO_ENABLED is deliberately left alone: the CI coverage job runs
-            # `go test -race` through `nix develop`, and -race requires cgo.
+            # CGO_ENABLED is deliberately left alone: `go test -race` needs cgo.
             export GOTOOLCHAIN=local
           '';
         };
