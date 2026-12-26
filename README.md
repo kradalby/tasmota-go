@@ -2,7 +2,7 @@
 
 A comprehensive Go library for controlling and configuring Tasmota smart devices via HTTP API.
 
-[![Test](https://github.com/kradalby/tasmota-go/workflows/Test/badge.svg)](https://github.com/kradalby/tasmota-go/actions)
+[![CI](https://github.com/kradalby/tasmota-go/actions/workflows/ci.yml/badge.svg)](https://github.com/kradalby/tasmota-go/actions)
 [![Go Report Card](https://goreportcard.com/badge/github.com/kradalby/tasmota-go)](https://goreportcard.com/report/github.com/kradalby/tasmota-go)
 [![GoDoc](https://godoc.org/github.com/kradalby/tasmota-go?status.svg)](https://godoc.org/github.com/kradalby/tasmota-go)
 [![Coverage](https://codecov.io/gh/kradalby/tasmota-go/branch/main/graph/badge.svg)](https://codecov.io/gh/kradalby/tasmota-go)
